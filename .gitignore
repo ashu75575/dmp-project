@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Model checkpoints
+*.pth
+*.pt
+
+# Dataset files
+data/raw/
+data/processed/
+
+# Logs
+*.log
+
+# VSCode
+.vscode/
+
+# PyTorch cache
+*.ckpt
